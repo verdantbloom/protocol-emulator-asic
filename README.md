@@ -1,3 +1,11 @@
+# protocol-emulator-asic
+
+Open-source programmable protocol emulator ASIC for the [Jane Street protocol emulator ASIC competition](https://blog.janestreet.com/protocol-emulator-asic-competition/). Target: IHP 130nm CMOS5L via Tiny Tapeout, 8x4 tiles. Deadline: 2027-01-18 23:59 AoE.
+
+Read the announcement: [ANNOUNCEMENT.md](ANNOUNCEMENT.md)
+
+---
+
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
 # Tiny Tapeout Verilog Project Template
